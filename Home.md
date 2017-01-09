@@ -1,20 +1,37 @@
 Welcome to the neuipgw_linux wiki!
 
-<h3>Quick Start</h3>
-
-<h5>To install it to your computer,</h5>
-
-open terminal and run
+## Install
 
 `$ sudo sh ./install.sh`
 
-By running the installer, you may start from the "Application Menu". <br>
-The program will be installed to /usr/local/neuipgw/ <br>
-You may change the configuration of the installed program by editing /usr/local/neuipgw/user.cfg
+You need have **curl** installed before installing this program.
 
+## Usage
 
-<h5>If you prefer not to install it,</h5>
+ipgw [-c | -d | -h] [-q] [-f] [-m] [-u <username>] [-p <password>]  
+Options:  
+  -c, --connect    Connect Neu ip gateway  
+  -d, --disconnect    Disconnect Neu ip gateway  
+  -f, --force    Perform force connection  
+  -m, --mobile    Connect as mobile device  
+  -q, --query    Query use of flow, balance, etc  
+  -u, --username VALUE    Specify username  
+  -p, --password VALUE    Specify password  
+  -h, --help    Show help message
 
-fill in the user.cfg with your campus network account.
+## Configure
 
-Just sh the ipgw.sh, it will work okay.
+The program can easily save your configs so that you won't need to input your account every time. To save a config permanently, you can either
+
+- run the installer
+- edit `/usr/local/neuipgw/user.cfg`
+
+To load a config for only one time, you can use command
+
+`$ ipgw -u __yourusername__ -p __yourpassword__`
+
+or
+
+`$ ipgw -u __yourusername__`
+
+and the program will ask you to input your password.
