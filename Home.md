@@ -21,10 +21,10 @@ Options:
 
 ## Configure
 
-The program can easily save your configs so that you won't need to input your account every time. To save a config permanently, you can either
+The program can easily save your configs so that you won't need to input your account every time. To save/update a config permanently, you can either
 
 - run the installer
-- edit `/usr/local/neuipgw/user.cfg`
+- edit `/etc/neuipgw/user.cfg`
 
 To load a config for only one time, you can use command
 
