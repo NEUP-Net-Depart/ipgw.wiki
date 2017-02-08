@@ -2,7 +2,7 @@ Welcome to the neuipgw_linux wiki!
 
 ## Install
 
-`$ sudo sh ./install.sh`
+`$ sh ./install.sh`
 
 You need have **curl** installed before installing this program.
 
@@ -24,7 +24,9 @@ Options:
 The program can easily save your configs so that you won't need to input your account every time. To save/update a config permanently, you can either
 
 - run the installer
-- edit `/etc/neuipgw/user.cfg`
+- edit `~/.neuipgw/user.cfg`
+
+Note: A copy of the installer should be stored at `/opt/2645/neuipgw/install.sh`
 
 To load a config for only one time, you can use command
 
@@ -35,3 +37,11 @@ or
 `$ ipgw -u __yourusername__`
 
 and the program will ask you to input your password.
+
+## Uninstall
+
+To uninstall,
+
+`$ sh /opt/2645/neuipgw/uninstall.sh`
+
+Or if you hold a copy of this repository, the script in that will also work.
