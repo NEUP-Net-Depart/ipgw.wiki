@@ -38,6 +38,11 @@ or
 
 and the program will ask you to input your password.
 
+**For version v2.1 and previous**
+
+The program will be installed to /usr/local/neuipgw/   
+The configuration file will be stored at /usr/local/neuipgw/user.cfg
+
 ## Uninstall
 
 To uninstall,
