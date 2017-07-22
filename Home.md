@@ -4,8 +4,6 @@ Welcome to the neuipgw_linux wiki!
 
 `$ sh ./install.sh`
 
-You need have **curl** installed before installing this program.
-
 ## Usage
 
 ipgw [-c | -d | -h] [-q] [-f] [-m] [-u <username>] [-p <password>]  
